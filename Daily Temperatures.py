@@ -41,4 +41,5 @@ class Solution:
             stack.append(i)
         
         return result 
-            
+# rev November 23rd 2026 
+# the code is actually not that complex, very straighforward, just need to understand the monotonic stack concept and how to use it.
