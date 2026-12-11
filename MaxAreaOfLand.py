@@ -38,3 +38,6 @@ class Solution:
                     self.maxLand = max(self.maxLand, landArea(i, j))
         
         return self.maxLand
+
+
+# Ref Dec 11, 2026
